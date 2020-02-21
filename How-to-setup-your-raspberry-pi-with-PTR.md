@@ -1,4 +1,4 @@
-# Setting up your Raspberry pi with PTR
+
 1. Download the Image from the project page. 
 2. Prepare you SD and make sure that it has enough space (16GB SD recommended )
 3. Loading the Image on to the SD Card with the use of the following Software
